@@ -71,11 +71,6 @@ A startup guidance platform with an intelligent survey, domain prediction, and t
 
 **Tech:** React · TypeScript · Supabase · React Router · Tailwind CSS
 
-### [OIBSIP — Data Science Internship Projects](https://github.com/HassanShahid12/OIBSIP)
-Hands-on data science projects including sales prediction, car price prediction, and unemployment analysis using data preparation, exploratory analysis, and machine learning.
-
-**Tech:** Python · Pandas · Scikit-learn · Matplotlib · Seaborn · Jupyter
-
 ### PoseCorrect — Computer Vision & Posture Feedback
 An academic project exploring pose estimation and exercise feedback with webcam input, using joint-angle analysis and repetition tracking.
 
